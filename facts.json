@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-14",
-      "cat": "History",
-      "stat": "1879",
-      "text": "In 1879, a year before the Army officially came to America, teenager Eliza Shirley and her parents, Amos and Annie, held Salvation Army meetings in an old chair factory in Philadelphia. Their success led William Booth to send help.",
-      "source": ""
-    },
-    {
       "date": "2026-10-15",
       "cat": "Service",
       "stat": "1923",
@@ -420,6 +413,13 @@
       "stat": "",
       "text": "Salvation Army soldiers promise to live alcohol free. The Army says they do this in solidarity with people hurt by alcohol, and that an alcohol-free church family has often helped people in their recovery.",
       "source": ""
+    },
+    {
+      "date": "2026-12-13",
+      "cat": "History",
+      "stat": "1887",
+      "text": "Armenian-born Joseph Garabed, known as Joe the Turk, became a Salvation Army officer in 1887. He was arrested 53 times, mostly for disturbing the peace, while preaching in the streets. He served 38 years, and his funeral was held in New York.",
+      "source": ""
     }
   ],
   "used": [
@@ -520,6 +520,7 @@
     "In The Salvation Army, a tambourine is called a timbrel, as in the Bible, where Miriam, sister of Moses, played one. Timbrel brigades perform with ribbons and precise timing, and they also accompany songs in worship.",
     "Emma Westbrook was one of the women who brought The Salvation Army to New York in 1880. In 1930, at a big meeting in Battery Park on the spot of that first meeting, she looked at the crowd and said, “What hath God wrought?”",
     "Right here in Harlem, The Salvation Army runs EastView Residence, an affordable living community for adults 55 and older. Its community centers also offer seniors partial scholarships for a five-day stay at Star Lake Camp.",
-    "Salvation Army soldiers promise to live alcohol free. The Army says they do this in solidarity with people hurt by alcohol, and that an alcohol-free church family has often helped people in their recovery."
+    "Salvation Army soldiers promise to live alcohol free. The Army says they do this in solidarity with people hurt by alcohol, and that an alcohol-free church family has often helped people in their recovery.",
+    "Armenian-born Joseph Garabed, known as Joe the Turk, became a Salvation Army officer in 1887. He was arrested 53 times, mostly for disturbing the peace, while preaching in the streets. He served 38 years, and his funeral was held in New York."
   ]
 }
