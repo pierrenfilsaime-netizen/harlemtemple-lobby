@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-17",
-      "cat": "History",
-      "stat": "1930",
-      "text": "The Salvation Army's Art Deco headquarters at 120 West 14th Street in Manhattan, designed by Ralph Walker, opened in 1930. On October 17, 2017, nine years ago today, New York City named it an official landmark.",
-      "source": ""
-    },
-    {
       "date": "2026-10-18",
       "cat": "Service",
       "stat": "2M",
@@ -420,6 +413,13 @@
       "stat": "1887",
       "text": "The New York Staff Band is the oldest Salvation Army staff band in continuous existence. It first performed on June 18, 1887, at the Lyceum theater in Brooklyn. Members give their time freely, on top of their day jobs, to praise God through music.",
       "source": ""
+    },
+    {
+      "date": "2026-12-16",
+      "cat": "History",
+      "stat": "1969",
+      "text": "B. Barton McIntyre led our own Harlem Temple Corps early in his career and returned in 1955 with the theme “Watch Us Grow.” In 1969 he became a lieutenant colonel, the highest-ranking Black officer in The Salvation Army at that time.",
+      "source": ""
     }
   ],
   "used": [
@@ -523,6 +523,7 @@
     "Salvation Army soldiers promise to live alcohol free. The Army says they do this in solidarity with people hurt by alcohol, and that an alcohol-free church family has often helped people in their recovery.",
     "Armenian-born Joseph Garabed, known as Joe the Turk, became a Salvation Army officer in 1887. He was arrested 53 times, mostly for disturbing the peace, while preaching in the streets. He served 38 years, and his funeral was held in New York.",
     "In the first year of the COVID-19 pandemic, from March 2020 to March 2021, The Salvation Army of Greater New York served more than 7 million meals. In all of 2019, it had served 3.5 million.",
-    "The New York Staff Band is the oldest Salvation Army staff band in continuous existence. It first performed on June 18, 1887, at the Lyceum theater in Brooklyn. Members give their time freely, on top of their day jobs, to praise God through music."
+    "The New York Staff Band is the oldest Salvation Army staff band in continuous existence. It first performed on June 18, 1887, at the Lyceum theater in Brooklyn. Members give their time freely, on top of their day jobs, to praise God through music.",
+    "B. Barton McIntyre led our own Harlem Temple Corps early in his career and returned in 1955 with the theme “Watch Us Grow.” In 1969 he became a lieutenant colonel, the highest-ranking Black officer in The Salvation Army at that time."
   ]
 }
