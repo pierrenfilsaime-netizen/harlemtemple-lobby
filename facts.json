@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-18",
-      "cat": "Service",
-      "stat": "2M",
-      "text": "After Superstorm Sandy struck in October 2012, The Salvation Army handed out about two million ready-to-eat meals and 700,000 bottles of water at 17 locations in New York City in just 12 days.",
-      "source": "Salvation Army USA"
-    },
-    {
       "date": "2026-10-19",
       "cat": "Ecclesiastical",
       "stat": "1972",
@@ -420,6 +413,13 @@
       "stat": "1969",
       "text": "B. Barton McIntyre led our own Harlem Temple Corps early in his career and returned in 1955 with the theme “Watch Us Grow.” In 1969 he became a lieutenant colonel, the highest-ranking Black officer in The Salvation Army at that time.",
       "source": ""
+    },
+    {
+      "date": "2026-12-17",
+      "cat": "Service",
+      "stat": "50,000",
+      "text": "The Salvation Army gives about 50,000 free music lessons each year in the Greater New York area, at 38 local community centers. Children learn brass, percussion, singing and music theory, and can borrow an instrument at no cost.",
+      "source": "Salvation Army USA"
     }
   ],
   "used": [
@@ -524,6 +524,7 @@
     "Armenian-born Joseph Garabed, known as Joe the Turk, became a Salvation Army officer in 1887. He was arrested 53 times, mostly for disturbing the peace, while preaching in the streets. He served 38 years, and his funeral was held in New York.",
     "In the first year of the COVID-19 pandemic, from March 2020 to March 2021, The Salvation Army of Greater New York served more than 7 million meals. In all of 2019, it had served 3.5 million.",
     "The New York Staff Band is the oldest Salvation Army staff band in continuous existence. It first performed on June 18, 1887, at the Lyceum theater in Brooklyn. Members give their time freely, on top of their day jobs, to praise God through music.",
-    "B. Barton McIntyre led our own Harlem Temple Corps early in his career and returned in 1955 with the theme “Watch Us Grow.” In 1969 he became a lieutenant colonel, the highest-ranking Black officer in The Salvation Army at that time."
+    "B. Barton McIntyre led our own Harlem Temple Corps early in his career and returned in 1955 with the theme “Watch Us Grow.” In 1969 he became a lieutenant colonel, the highest-ranking Black officer in The Salvation Army at that time.",
+    "The Salvation Army gives about 50,000 free music lessons each year in the Greater New York area, at 38 local community centers. Children learn brass, percussion, singing and music theory, and can borrow an instrument at no cost."
   ]
 }
