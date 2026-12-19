@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-20",
-      "cat": "History",
-      "stat": "1880",
-      "text": "In 1880, The Salvation Army held its first indoor meeting in the United States at Harry Hill's Variety, a New York City music hall. Soon after, its first American convert, known as Ash Barrel Jimmy, found faith and later became an officer.",
-      "source": ""
-    },
-    {
       "date": "2026-10-21",
       "cat": "Service",
       "stat": "1900",
@@ -420,6 +413,13 @@
       "stat": "1917",
       "text": "The Salvation Army's highest honor is the Order of the Founder, begun in 1917 by General Bramwell Booth to mark outstanding service by officers and soldiers. The first awards went to 15 officers and one soldier in 1920.",
       "source": ""
+    },
+    {
+      "date": "2026-12-19",
+      "cat": "History",
+      "stat": "1982",
+      "text": "The Salvation Army's U.S. National Headquarters was once on 14th Street in Manhattan. In 1982 it moved to Verona, New Jersey, to be closer to Washington, D.C. In 1992 it bought its present building in Alexandria, Virginia.",
+      "source": ""
     }
   ],
   "used": [
@@ -526,6 +526,7 @@
     "The New York Staff Band is the oldest Salvation Army staff band in continuous existence. It first performed on June 18, 1887, at the Lyceum theater in Brooklyn. Members give their time freely, on top of their day jobs, to praise God through music.",
     "B. Barton McIntyre led our own Harlem Temple Corps early in his career and returned in 1955 with the theme “Watch Us Grow.” In 1969 he became a lieutenant colonel, the highest-ranking Black officer in The Salvation Army at that time.",
     "The Salvation Army gives about 50,000 free music lessons each year in the Greater New York area, at 38 local community centers. Children learn brass, percussion, singing and music theory, and can borrow an instrument at no cost.",
-    "The Salvation Army's highest honor is the Order of the Founder, begun in 1917 by General Bramwell Booth to mark outstanding service by officers and soldiers. The first awards went to 15 officers and one soldier in 1920."
+    "The Salvation Army's highest honor is the Order of the Founder, begun in 1917 by General Bramwell Booth to mark outstanding service by officers and soldiers. The first awards went to 15 officers and one soldier in 1920.",
+    "The Salvation Army's U.S. National Headquarters was once on 14th Street in Manhattan. In 1982 it moved to Verona, New Jersey, to be closer to Washington, D.C. In 1992 it bought its present building in Alexandria, Virginia."
   ]
 }
