@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-21",
-      "cat": "Service",
-      "stat": "1900",
-      "text": "The Salvation Army's disaster work began in September 1900, when a hurricane struck Galveston, Texas, and killed thousands. Officers came from across the country to feed and shelter survivors and offer emotional and spiritual support.",
-      "source": ""
-    },
-    {
       "date": "2026-10-22",
       "cat": "Ecclesiastical",
       "stat": "1886",
@@ -420,6 +413,13 @@
       "stat": "1982",
       "text": "The Salvation Army's U.S. National Headquarters was once on 14th Street in Manhattan. In 1982 it moved to Verona, New Jersey, to be closer to Washington, D.C. In 1992 it bought its present building in Alexandria, Virginia.",
       "source": ""
+    },
+    {
+      "date": "2026-12-20",
+      "cat": "Service",
+      "stat": "300+",
+      "text": "Twice a year, in summer and winter, The Salvation Army joins other faith-based groups in the Rescue Alliance NYC for Don't Walk By, a day of outreach to New Yorkers living on the street. The event has reached more than 300 people.",
+      "source": "Salvation Army Greater New York"
     }
   ],
   "used": [
@@ -527,6 +527,7 @@
     "B. Barton McIntyre led our own Harlem Temple Corps early in his career and returned in 1955 with the theme “Watch Us Grow.” In 1969 he became a lieutenant colonel, the highest-ranking Black officer in The Salvation Army at that time.",
     "The Salvation Army gives about 50,000 free music lessons each year in the Greater New York area, at 38 local community centers. Children learn brass, percussion, singing and music theory, and can borrow an instrument at no cost.",
     "The Salvation Army's highest honor is the Order of the Founder, begun in 1917 by General Bramwell Booth to mark outstanding service by officers and soldiers. The first awards went to 15 officers and one soldier in 1920.",
-    "The Salvation Army's U.S. National Headquarters was once on 14th Street in Manhattan. In 1982 it moved to Verona, New Jersey, to be closer to Washington, D.C. In 1992 it bought its present building in Alexandria, Virginia."
+    "The Salvation Army's U.S. National Headquarters was once on 14th Street in Manhattan. In 1982 it moved to Verona, New Jersey, to be closer to Washington, D.C. In 1992 it bought its present building in Alexandria, Virginia.",
+    "Twice a year, in summer and winter, The Salvation Army joins other faith-based groups in the Rescue Alliance NYC for Don't Walk By, a day of outreach to New Yorkers living on the street. The event has reached more than 300 people."
   ]
 }
