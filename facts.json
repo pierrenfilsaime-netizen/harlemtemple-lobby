@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-23",
-      "cat": "History",
-      "stat": "1887",
-      "text": "In 1887, William Booth's son Ballington and his wife, Maud, took command of The Salvation Army in the United States. After a disagreement over policy, they resigned in 1896 and founded a new charity, Volunteers of America.",
-      "source": ""
-    },
-    {
       "date": "2026-10-24",
       "cat": "Service",
       "stat": "",
@@ -420,6 +413,13 @@
       "stat": "1929",
       "text": "In 1929, Edward Higgins became the first General of The Salvation Army to be elected by a High Council. He had served as Chief of the Staff since 1919 and led the worldwide Army until 1934.",
       "source": ""
+    },
+    {
+      "date": "2026-12-22",
+      "cat": "Ecclesiastical",
+      "stat": "1948",
+      "text": "The Salvation Army was one of the founding churches of the World Council of Churches, formed in Amsterdam in 1948. Today it holds adviser status, and it also keeps ties with the Roman Catholic Church, the Anglican Communion and the World Methodist Council.",
+      "source": ""
     }
   ],
   "used": [
@@ -529,6 +529,7 @@
     "The Salvation Army's highest honor is the Order of the Founder, begun in 1917 by General Bramwell Booth to mark outstanding service by officers and soldiers. The first awards went to 15 officers and one soldier in 1920.",
     "The Salvation Army's U.S. National Headquarters was once on 14th Street in Manhattan. In 1982 it moved to Verona, New Jersey, to be closer to Washington, D.C. In 1992 it bought its present building in Alexandria, Virginia.",
     "Twice a year, in summer and winter, The Salvation Army joins other faith-based groups in the Rescue Alliance NYC for Don't Walk By, a day of outreach to New Yorkers living on the street. The event has reached more than 300 people.",
-    "In 1929, Edward Higgins became the first General of The Salvation Army to be elected by a High Council. He had served as Chief of the Staff since 1919 and led the worldwide Army until 1934."
+    "In 1929, Edward Higgins became the first General of The Salvation Army to be elected by a High Council. He had served as Chief of the Staff since 1919 and led the worldwide Army until 1934.",
+    "The Salvation Army was one of the founding churches of the World Council of Churches, formed in Amsterdam in 1948. Today it holds adviser status, and it also keeps ties with the Roman Catholic Church, the Anglican Communion and the World Methodist Council."
   ]
 }
