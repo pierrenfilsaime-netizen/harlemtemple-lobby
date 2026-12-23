@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-24",
-      "cat": "Service",
-      "stat": "",
-      "text": "The Salvation Army's Adult Rehabilitation Centers make up the largest residential rehabilitation program in the United States. The program is free for participants and is funded mainly by sales at Salvation Army Family Thrift Stores.",
-      "source": ""
-    },
-    {
       "date": "2026-10-25",
       "cat": "Ecclesiastical",
       "stat": "4",
@@ -420,6 +413,13 @@
       "stat": "1948",
       "text": "The Salvation Army was one of the founding churches of the World Council of Churches, formed in Amsterdam in 1948. Today it holds adviser status, and it also keeps ties with the Roman Catholic Church, the Anglican Communion and the World Methodist Council.",
       "source": ""
+    },
+    {
+      "date": "2026-12-23",
+      "cat": "Service",
+      "stat": "",
+      "text": "The Salvation Army of Greater New York has a mobile outreach team that meets hundreds of homeless New Yorkers each year. It brings food, clean socks and hygiene kits, and in winter it hands out coats, hats, gloves and scarves.",
+      "source": ""
     }
   ],
   "used": [
@@ -530,6 +530,7 @@
     "The Salvation Army's U.S. National Headquarters was once on 14th Street in Manhattan. In 1982 it moved to Verona, New Jersey, to be closer to Washington, D.C. In 1992 it bought its present building in Alexandria, Virginia.",
     "Twice a year, in summer and winter, The Salvation Army joins other faith-based groups in the Rescue Alliance NYC for Don't Walk By, a day of outreach to New Yorkers living on the street. The event has reached more than 300 people.",
     "In 1929, Edward Higgins became the first General of The Salvation Army to be elected by a High Council. He had served as Chief of the Staff since 1919 and led the worldwide Army until 1934.",
-    "The Salvation Army was one of the founding churches of the World Council of Churches, formed in Amsterdam in 1948. Today it holds adviser status, and it also keeps ties with the Roman Catholic Church, the Anglican Communion and the World Methodist Council."
+    "The Salvation Army was one of the founding churches of the World Council of Churches, formed in Amsterdam in 1948. Today it holds adviser status, and it also keeps ties with the Roman Catholic Church, the Anglican Communion and the World Methodist Council.",
+    "The Salvation Army of Greater New York has a mobile outreach team that meets hundreds of homeless New Yorkers each year. It brings food, clean socks and hygiene kits, and in winter it hands out coats, hats, gloves and scarves."
   ]
 }
