@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-26",
-      "cat": "History",
-      "stat": "1901",
-      "text": "In 1901, money dropped into Salvation Army red kettles in New York City paid for a huge sit-down Christmas dinner at Madison Square Garden. It was the first of its kind, served to people in need.",
-      "source": ""
-    },
-    {
       "date": "2026-10-27",
       "cat": "Service",
       "stat": "4.7M+",
@@ -420,6 +413,13 @@
       "stat": "1849",
       "text": "George Scott Railton, who led the first Salvation Army officers to New York in 1880, was born in Arbroath, Scotland, in 1849. He later led the Army's work in Germany and France. A memorial to him stands in Battery Park, Manhattan.",
       "source": ""
+    },
+    {
+      "date": "2026-12-25",
+      "cat": "Ecclesiastical",
+      "stat": "2011",
+      "text": "Every Thursday, Salvationists around the world join a 30-minute prayer meeting, held between 5 and 8 a.m. local time. General Linda Bond launched the Worldwide Prayer Meeting on September 1, 2011.",
+      "source": ""
     }
   ],
   "used": [
@@ -532,6 +532,7 @@
     "In 1929, Edward Higgins became the first General of The Salvation Army to be elected by a High Council. He had served as Chief of the Staff since 1919 and led the worldwide Army until 1934.",
     "The Salvation Army was one of the founding churches of the World Council of Churches, formed in Amsterdam in 1948. Today it holds adviser status, and it also keeps ties with the Roman Catholic Church, the Anglican Communion and the World Methodist Council.",
     "The Salvation Army of Greater New York has a mobile outreach team that meets hundreds of homeless New Yorkers each year. It brings food, clean socks and hygiene kits, and in winter it hands out coats, hats, gloves and scarves.",
-    "George Scott Railton, who led the first Salvation Army officers to New York in 1880, was born in Arbroath, Scotland, in 1849. He later led the Army's work in Germany and France. A memorial to him stands in Battery Park, Manhattan."
+    "George Scott Railton, who led the first Salvation Army officers to New York in 1880, was born in Arbroath, Scotland, in 1849. He later led the Army's work in Germany and France. A memorial to him stands in Battery Park, Manhattan.",
+    "Every Thursday, Salvationists around the world join a 30-minute prayer meeting, held between 5 and 8 a.m. local time. General Linda Bond launched the Worldwide Prayer Meeting on September 1, 2011."
   ]
 }
