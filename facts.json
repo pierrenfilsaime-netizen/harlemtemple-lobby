@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-27",
-      "cat": "Service",
-      "stat": "4.7M+",
-      "text": "After Hurricane Katrina struck the Gulf Coast in 2005, The Salvation Army served more than 4.7 million hot meals from 178 mobile feeding units and 11 field kitchens. It also gave spiritual and emotional care to nearly 103,000 people.",
-      "source": "Salvation Army USA"
-    },
-    {
       "date": "2026-10-28",
       "cat": "Ecclesiastical",
       "stat": "1910",
@@ -420,6 +413,13 @@
       "stat": "2011",
       "text": "Every Thursday, Salvationists around the world join a 30-minute prayer meeting, held between 5 and 8 a.m. local time. General Linda Bond launched the Worldwide Prayer Meeting on September 1, 2011.",
       "source": ""
+    },
+    {
+      "date": "2026-12-26",
+      "cat": "Service",
+      "stat": "5",
+      "text": "The Salvation Army of Greater New York runs five licensed child care centers in the city, free for eligible families. In 2023, 127 children were enrolled.",
+      "source": "Salvation Army GNY"
     }
   ],
   "used": [
@@ -533,6 +533,7 @@
     "The Salvation Army was one of the founding churches of the World Council of Churches, formed in Amsterdam in 1948. Today it holds adviser status, and it also keeps ties with the Roman Catholic Church, the Anglican Communion and the World Methodist Council.",
     "The Salvation Army of Greater New York has a mobile outreach team that meets hundreds of homeless New Yorkers each year. It brings food, clean socks and hygiene kits, and in winter it hands out coats, hats, gloves and scarves.",
     "George Scott Railton, who led the first Salvation Army officers to New York in 1880, was born in Arbroath, Scotland, in 1849. He later led the Army's work in Germany and France. A memorial to him stands in Battery Park, Manhattan.",
-    "Every Thursday, Salvationists around the world join a 30-minute prayer meeting, held between 5 and 8 a.m. local time. General Linda Bond launched the Worldwide Prayer Meeting on September 1, 2011."
+    "Every Thursday, Salvationists around the world join a 30-minute prayer meeting, held between 5 and 8 a.m. local time. General Linda Bond launched the Worldwide Prayer Meeting on September 1, 2011.",
+    "The Salvation Army of Greater New York runs five licensed child care centers in the city, free for eligible families. In 2023, 127 children were enrolled."
   ]
 }
