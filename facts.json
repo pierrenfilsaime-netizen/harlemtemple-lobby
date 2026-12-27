@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-28",
-      "cat": "Ecclesiastical",
-      "stat": "1910",
-      "text": "In 1910, William Booth could not attend the officers' annual Christmas Eve convention, so he sent a telegram. It held just one word: “Others.” That word still sums up The Salvation Army's call to serve.",
-      "source": ""
-    },
-    {
       "date": "2026-10-29",
       "cat": "History",
       "stat": "1897",
@@ -420,6 +413,13 @@
       "stat": "5",
       "text": "The Salvation Army of Greater New York runs five licensed child care centers in the city, free for eligible families. In 2023, 127 children were enrolled.",
       "source": "Salvation Army GNY"
+    },
+    {
+      "date": "2026-12-27",
+      "cat": "History",
+      "stat": "1903",
+      "text": "Emma Booth-Tucker, daughter of William and Catherine Booth, co-led The Salvation Army in the U.S. from 1896 with the title Consul. She died in a train accident in Missouri in 1903, at 43. Thousands came to her funeral at Carnegie Music Hall in New York.",
+      "source": ""
     }
   ],
   "used": [
@@ -534,6 +534,7 @@
     "The Salvation Army of Greater New York has a mobile outreach team that meets hundreds of homeless New Yorkers each year. It brings food, clean socks and hygiene kits, and in winter it hands out coats, hats, gloves and scarves.",
     "George Scott Railton, who led the first Salvation Army officers to New York in 1880, was born in Arbroath, Scotland, in 1849. He later led the Army's work in Germany and France. A memorial to him stands in Battery Park, Manhattan.",
     "Every Thursday, Salvationists around the world join a 30-minute prayer meeting, held between 5 and 8 a.m. local time. General Linda Bond launched the Worldwide Prayer Meeting on September 1, 2011.",
-    "The Salvation Army of Greater New York runs five licensed child care centers in the city, free for eligible families. In 2023, 127 children were enrolled."
+    "The Salvation Army of Greater New York runs five licensed child care centers in the city, free for eligible families. In 2023, 127 children were enrolled.",
+    "Emma Booth-Tucker, daughter of William and Catherine Booth, co-led The Salvation Army in the U.S. from 1896 with the title Consul. She died in a train accident in Missouri in 1903, at 43. Thousands came to her funeral at Carnegie Music Hall in New York."
   ]
 }
