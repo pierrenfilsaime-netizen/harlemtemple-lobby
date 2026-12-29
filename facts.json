@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-30",
-      "cat": "Service",
-      "stat": "350",
-      "text": "Since 1885, The Salvation Army has helped reunite families who lost touch. Its Missing Persons service in our USA Eastern Territory finds an average of 350 people a year, and never shares where someone is without their consent.",
-      "source": "Salvation Army USA Eastern Territory"
-    },
-    {
       "date": "2026-10-31",
       "cat": "Ecclesiastical",
       "stat": "Age 7",
@@ -420,6 +413,13 @@
       "stat": "1896",
       "text": "Since 1896, The Salvation Army's Corps Cadets program has trained young people to grow in faith and serve. Its course is called BOLD, which stands for Bible study, Our heritage, Leadership and Discipleship.",
       "source": ""
+    },
+    {
+      "date": "2026-12-29",
+      "cat": "History",
+      "stat": "1957",
+      "text": "NewYork-Presbyterian Queens began as a Salvation Army rescue home for women on East 123rd Street in Manhattan. It grew into Booth Memorial Hospital, and in 1957 the Army opened a new 210-bed hospital in Flushing, Queens.",
+      "source": ""
     }
   ],
   "used": [
@@ -536,6 +536,7 @@
     "Every Thursday, Salvationists around the world join a 30-minute prayer meeting, held between 5 and 8 a.m. local time. General Linda Bond launched the Worldwide Prayer Meeting on September 1, 2011.",
     "The Salvation Army of Greater New York runs five licensed child care centers in the city, free for eligible families. In 2023, 127 children were enrolled.",
     "Emma Booth-Tucker, daughter of William and Catherine Booth, co-led The Salvation Army in the U.S. from 1896 with the title Consul. She died in a train accident in Missouri in 1903, at 43. Thousands came to her funeral at Carnegie Music Hall in New York.",
-    "Since 1896, The Salvation Army's Corps Cadets program has trained young people to grow in faith and serve. Its course is called BOLD, which stands for Bible study, Our heritage, Leadership and Discipleship."
+    "Since 1896, The Salvation Army's Corps Cadets program has trained young people to grow in faith and serve. Its course is called BOLD, which stands for Bible study, Our heritage, Leadership and Discipleship.",
+    "NewYork-Presbyterian Queens began as a Salvation Army rescue home for women on East 123rd Street in Manhattan. It grew into Booth Memorial Hospital, and in 1957 the Army opened a new 210-bed hospital in Flushing, Queens."
   ]
 }
