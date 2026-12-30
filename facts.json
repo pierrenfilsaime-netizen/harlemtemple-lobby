@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-10-31",
-      "cat": "Ecclesiastical",
-      "stat": "Age 7",
-      "text": "Children can be part of The Salvation Army too. From age 7, a child can become a junior soldier by signing the Junior Soldier’s Promise, which begins, “I know that Jesus is my Saviour from sin.”",
-      "source": ""
-    },
-    {
       "date": "2026-11-01",
       "cat": "History",
       "stat": "1912",
@@ -420,6 +413,13 @@
       "stat": "1957",
       "text": "NewYork-Presbyterian Queens began as a Salvation Army rescue home for women on East 123rd Street in Manhattan. It grew into Booth Memorial Hospital, and in 1957 the Army opened a new 210-bed hospital in Flushing, Queens.",
       "source": ""
+    },
+    {
+      "date": "2026-12-30",
+      "cat": "Service",
+      "stat": "8",
+      "text": "The Salvation Army of Greater New York runs eight homes in the Bronx, Queens and Brooklyn for people with developmental disabilities. Residents receive therapy, learn independent living skills and take part in community life.",
+      "source": "Salvation Army of Greater New York"
     }
   ],
   "used": [
@@ -537,6 +537,7 @@
     "The Salvation Army of Greater New York runs five licensed child care centers in the city, free for eligible families. In 2023, 127 children were enrolled.",
     "Emma Booth-Tucker, daughter of William and Catherine Booth, co-led The Salvation Army in the U.S. from 1896 with the title Consul. She died in a train accident in Missouri in 1903, at 43. Thousands came to her funeral at Carnegie Music Hall in New York.",
     "Since 1896, The Salvation Army's Corps Cadets program has trained young people to grow in faith and serve. Its course is called BOLD, which stands for Bible study, Our heritage, Leadership and Discipleship.",
-    "NewYork-Presbyterian Queens began as a Salvation Army rescue home for women on East 123rd Street in Manhattan. It grew into Booth Memorial Hospital, and in 1957 the Army opened a new 210-bed hospital in Flushing, Queens."
+    "NewYork-Presbyterian Queens began as a Salvation Army rescue home for women on East 123rd Street in Manhattan. It grew into Booth Memorial Hospital, and in 1957 the Army opened a new 210-bed hospital in Flushing, Queens.",
+    "The Salvation Army of Greater New York runs eight homes in the Bronx, Queens and Brooklyn for people with developmental disabilities. Residents receive therapy, learn independent living skills and take part in community life."
   ]
 }
