@@ -2,13 +2,6 @@
   "about": "Daily Salvation Army Fact of the Day for the Harlem Temple lobby screen. One entry per date (YYYY-MM-DD). 'used' lists facts already shown so new ones are never repeated.",
   "facts": [
     {
-      "date": "2026-11-03",
-      "cat": "Ecclesiastical",
-      "stat": "",
-      "text": "Instead of a christening, The Salvation Army holds a dedication for a new baby, often during a Sunday service. No water is used. Parents thank God for their child and promise to raise them with Christian values.",
-      "source": ""
-    },
-    {
       "date": "2026-11-04",
       "cat": "History",
       "stat": "1829",
@@ -420,6 +413,13 @@
       "stat": "",
       "text": "Happy New Year! In The Salvation Army in the United Kingdom, the year begins with Covenant Sunday. In early January, corps hold special worship meetings where people commit the year ahead to God and sign covenant cards.",
       "source": ""
+    },
+    {
+      "date": "2027-01-02",
+      "cat": "Service",
+      "stat": "82¢",
+      "text": "Eighty-two cents of every dollar donated to The Salvation Army in the United States goes to programs and services across the country. Every gift, large or small, helps neighbors in need.",
+      "source": "Salvation Army USA Annual Report"
     }
   ],
   "used": [
@@ -540,6 +540,7 @@
     "NewYork-Presbyterian Queens began as a Salvation Army rescue home for women on East 123rd Street in Manhattan. It grew into Booth Memorial Hospital, and in 1957 the Army opened a new 210-bed hospital in Flushing, Queens.",
     "The Salvation Army of Greater New York runs eight homes in the Bronx, Queens and Brooklyn for people with developmental disabilities. Residents receive therapy, learn independent living skills and take part in community life.",
     "Samuel Logan Brengle, born in Indiana in 1860, became a well-loved Salvation Army teacher on holy living. In 1926 he became the first American-born officer to reach the rank of commissioner. His books include Helps to Holiness.",
-    "Happy New Year! In The Salvation Army in the United Kingdom, the year begins with Covenant Sunday. In early January, corps hold special worship meetings where people commit the year ahead to God and sign covenant cards."
+    "Happy New Year! In The Salvation Army in the United Kingdom, the year begins with Covenant Sunday. In early January, corps hold special worship meetings where people commit the year ahead to God and sign covenant cards.",
+    "Eighty-two cents of every dollar donated to The Salvation Army in the United States goes to programs and services across the country. Every gift, large or small, helps neighbors in need."
   ]
 }
